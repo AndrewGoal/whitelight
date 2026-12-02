@@ -1,0 +1,7 @@
+build/
+*.apk
+*.idsig
+keystore.jks
+.tv
+tools/ddc
+zig-*
